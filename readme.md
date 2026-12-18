@@ -38,7 +38,7 @@ O projeto reúne trabalhos desenvolvidos durante minha graduação em Sistemas d
 
 ## Demonstração
 
-Acesse: **vercel.com**
+Acesse: **https://myportifolio-two-ruddy.vercel.app/**
 
 ## Autor
 
